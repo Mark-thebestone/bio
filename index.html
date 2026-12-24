@@ -1,0 +1,59 @@
+  <!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>jar7</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      min-height: 100vh;
+      font-family: system-ui, -apple-system, sans-serif;
+      color: #f4f4f5;
+      background: #09090b;
+      display: grid;
+      place-items: center;
+      overflow: hidden;
+      position: relative;
+    }
+    .bg {
+      position: fixed;
+      inset: -20px;
+      background: url("https://images.unsplash.com/photo-1518709268805-4e9042af9f23?w=1600") center/cover no-repeat;
+      filter: blur(10px) brightness(0.32);
+      z-index: -2;
+    }
+    #enter {
+      position: fixed;
+      inset: 0;
+      background: rgba(9, 9, 11, 0.94);
+      backdrop-filter: blur(12px);
+      display: grid;
+      place-items: center;
+      z-index: 20;
+      cursor: pointer;
+      transition: opacity 0.35s ease;
+      font-size: 1.1rem;
+      letter-spacing: 1px;
+    }
+    #enter.hide { opacity: 0; pointer-events: none; }
+    .card {
+      width: min(420px, 92vw);
+      background: rgba(18, 18, 23, 0.72);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      backdrop-filter: blur(18px);
+      border-radius: 22px;
+      padding: 28px 24px;
+      text-align: center;
+      box-shadow: 0 25px 70px rgba(0, 0, 0, 0.65);
+    }
+    .avatar {
+      width: 96px;
+      height: 96px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 2px solid rgba(255, 255, 255, 0.25);
+      margin-bottom: 12px;
+    }
+    h1 { font-size: 1.5rem; font-weight: 700; }
+    .bio { color: #a1a1aa; font
